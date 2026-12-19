@@ -1,0 +1,214 @@
+{
+  "client": "OpenSSL 3.5.7 9 Jun 2026",
+  "server": "OpenSSL 3.5.8 25 Aug 2026",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "tls": "TLS 1.3",
+  "status": 200,
+  "payload": "two hops, one response\n",
+  "cases": {
+    "X25519": [
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519",
+          "offeredBytes": {
+            "X25519": 32
+          },
+          "serverShareBytes": 32,
+          "clientHelloBytes": 235,
+          "serverHelloBytes": 122
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519",
+          "offeredBytes": {
+            "X25519": 32
+          },
+          "serverShareBytes": 32,
+          "clientHelloBytes": 235,
+          "serverHelloBytes": 122
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519",
+          "offeredBytes": {
+            "X25519": 32
+          },
+          "serverShareBytes": 32,
+          "clientHelloBytes": 235,
+          "serverHelloBytes": 122
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519",
+          "offeredBytes": {
+            "X25519": 32
+          },
+          "serverShareBytes": 32,
+          "clientHelloBytes": 235,
+          "serverHelloBytes": 122
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519",
+          "offeredBytes": {
+            "X25519": 32
+          },
+          "serverShareBytes": 32,
+          "clientHelloBytes": 235,
+          "serverHelloBytes": 122
+        }
+      }
+    ],
+    "X25519MLKEM768": [
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        }
+      },
+      {
+        "front": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        },
+        "origin": {
+          "selected": "X25519MLKEM768",
+          "offeredBytes": {
+            "X25519MLKEM768": 1216
+          },
+          "serverShareBytes": 1120,
+          "clientHelloBytes": 1411,
+          "serverHelloBytes": 1210
+        }
+      }
+    ]
+  }
+}

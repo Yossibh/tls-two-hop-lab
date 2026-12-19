@@ -1,0 +1,6 @@
+__pycache__/
+*.key
+*.pem
+*.csr
+*.srl
+/client
